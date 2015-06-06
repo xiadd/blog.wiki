@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+一些长文就放这
